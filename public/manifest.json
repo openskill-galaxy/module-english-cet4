@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "英语四级备考",
+  "name": "OpenSkill Galaxy — 英语四级备考",
+  "description": "面向准备大学英语四级考试的学生，提供词汇、语法、阅读理解、长篇阅读、翻译、写作、听力文本训练、模拟考试、错题复习和备考路线的静态学习模块。所有题目均为原创模拟练习（curated-generated），不使用官方真题原文。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-english-cet4/",
+  "scope": "/module-english-cet4/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

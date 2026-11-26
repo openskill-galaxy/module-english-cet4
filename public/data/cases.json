@@ -31,7 +31,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0001"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-002",
@@ -65,7 +66,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0002"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-003",
@@ -99,7 +101,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0003"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-004",
@@ -133,7 +136,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0004"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-005",
@@ -167,7 +171,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0005"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-006",
@@ -201,7 +206,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0006"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-007",
@@ -235,7 +241,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0007"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-008",
@@ -269,7 +276,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0008"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-009",
@@ -303,7 +311,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0009"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-010",
@@ -337,7 +346,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0010"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-011",
@@ -371,7 +381,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0011"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-012",
@@ -405,7 +416,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0012"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-013",
@@ -439,7 +451,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0013"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-014",
@@ -473,7 +486,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0014"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-015",
@@ -507,7 +521,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0015"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-016",
@@ -541,7 +556,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0016"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-017",
@@ -575,7 +591,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0017"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-018",
@@ -609,7 +626,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0018"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-019",
@@ -643,7 +661,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0019"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-020",
@@ -677,7 +696,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0020"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-021",
@@ -711,7 +731,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0021"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-022",
@@ -745,7 +766,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0022"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-023",
@@ -779,7 +801,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0023"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-024",
@@ -813,7 +836,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0024"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-025",
@@ -847,7 +871,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0025"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-026",
@@ -881,7 +906,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0026"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-027",
@@ -915,7 +941,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0027"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-028",
@@ -949,7 +976,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0028"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-029",
@@ -983,7 +1011,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0029"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-030",
@@ -1017,7 +1046,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0030"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-031",
@@ -1051,7 +1081,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0031"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-032",
@@ -1085,7 +1116,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0032"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-033",
@@ -1119,7 +1151,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0033"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-034",
@@ -1153,7 +1186,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0034"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-035",
@@ -1187,7 +1221,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0035"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-036",
@@ -1221,7 +1256,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0036"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-037",
@@ -1255,7 +1291,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0037"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-038",
@@ -1289,7 +1326,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0038"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-039",
@@ -1323,7 +1361,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0039"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-040",
@@ -1357,7 +1396,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0040"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-041",
@@ -1391,7 +1431,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0041"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-042",
@@ -1425,7 +1466,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0042"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-043",
@@ -1459,7 +1501,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0043"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-044",
@@ -1493,7 +1536,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0044"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-045",
@@ -1527,7 +1571,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0045"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-046",
@@ -1561,7 +1606,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0046"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-047",
@@ -1595,7 +1641,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0047"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-048",
@@ -1629,7 +1676,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0048"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-049",
@@ -1663,7 +1711,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0049"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-050",
@@ -1697,7 +1746,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0050"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-051",
@@ -1731,7 +1781,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0051"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-052",
@@ -1765,7 +1816,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0052"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-053",
@@ -1799,7 +1851,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0053"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-054",
@@ -1833,7 +1886,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0054"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-055",
@@ -1867,7 +1921,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0055"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-056",
@@ -1901,7 +1956,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0056"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-057",
@@ -1935,7 +1991,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0057"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-058",
@@ -1969,7 +2026,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0058"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-059",
@@ -2003,7 +2061,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0059"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-060",
@@ -2037,7 +2096,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0060"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-061",
@@ -2071,7 +2131,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0061"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-062",
@@ -2105,7 +2166,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0062"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-063",
@@ -2139,7 +2201,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0063"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-064",
@@ -2173,7 +2236,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0064"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-065",
@@ -2207,7 +2271,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0065"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-066",
@@ -2241,7 +2306,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0066"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-067",
@@ -2275,7 +2341,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0067"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-068",
@@ -2309,7 +2376,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0068"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-069",
@@ -2343,7 +2411,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0069"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-070",
@@ -2377,7 +2446,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0070"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-071",
@@ -2411,7 +2481,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0071"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-072",
@@ -2445,7 +2516,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0072"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-073",
@@ -2479,7 +2551,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0073"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-074",
@@ -2513,7 +2586,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0074"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-075",
@@ -2547,7 +2621,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0075"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-076",
@@ -2581,7 +2656,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0076"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-077",
@@ -2615,7 +2691,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0077"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-078",
@@ -2649,7 +2726,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0078"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-079",
@@ -2683,7 +2761,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0079"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-080",
@@ -2717,7 +2796,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0080"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-081",
@@ -2751,7 +2831,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0081"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-082",
@@ -2785,7 +2866,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0082"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-083",
@@ -2819,7 +2901,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0083"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-084",
@@ -2853,7 +2936,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0084"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-085",
@@ -2887,7 +2971,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0085"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-086",
@@ -2921,7 +3006,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0086"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-087",
@@ -2955,7 +3041,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0087"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-088",
@@ -2989,7 +3076,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0088"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-089",
@@ -3023,7 +3111,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0089"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-090",
@@ -3057,7 +3146,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0090"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-091",
@@ -3091,7 +3181,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0091"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-092",
@@ -3125,7 +3216,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0092"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-093",
@@ -3159,7 +3251,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0093"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-094",
@@ -3193,7 +3286,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0094"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-095",
@@ -3227,7 +3321,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0095"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-096",
@@ -3261,7 +3356,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0096"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-097",
@@ -3295,7 +3391,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0097"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-098",
@@ -3329,7 +3426,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0098"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-099",
@@ -3363,7 +3461,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0099"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-100",
@@ -3397,7 +3496,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0100"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-101",
@@ -3431,7 +3531,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0101"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-102",
@@ -3465,7 +3566,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0102"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-103",
@@ -3499,7 +3601,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0103"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-104",
@@ -3533,7 +3636,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0104"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-105",
@@ -3567,7 +3671,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0105"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-106",
@@ -3601,7 +3706,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0106"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-107",
@@ -3635,7 +3741,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0107"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-108",
@@ -3669,7 +3776,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0108"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-109",
@@ -3703,7 +3811,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0109"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-110",
@@ -3737,7 +3846,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0110"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-111",
@@ -3771,7 +3881,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0111"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-112",
@@ -3805,7 +3916,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0112"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-113",
@@ -3839,7 +3951,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0113"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-114",
@@ -3873,7 +3986,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0114"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-115",
@@ -3907,7 +4021,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0115"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-116",
@@ -3941,7 +4056,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0116"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-117",
@@ -3975,7 +4091,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0117"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-118",
@@ -4009,7 +4126,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0118"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-119",
@@ -4043,7 +4161,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0119"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-120",
@@ -4077,7 +4196,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0120"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-121",
@@ -4111,7 +4231,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0121"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-122",
@@ -4145,7 +4266,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0122"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-123",
@@ -4179,7 +4301,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0123"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-124",
@@ -4213,7 +4336,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0124"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-125",
@@ -4247,7 +4371,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0125"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-126",
@@ -4281,7 +4406,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0126"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-127",
@@ -4315,7 +4441,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0127"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-128",
@@ -4349,7 +4476,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0128"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-129",
@@ -4383,7 +4511,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0129"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-130",
@@ -4417,7 +4546,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0130"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-131",
@@ -4451,7 +4581,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0131"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-132",
@@ -4485,7 +4616,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0132"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-133",
@@ -4519,7 +4651,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0133"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-134",
@@ -4553,7 +4686,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0134"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-135",
@@ -4587,7 +4721,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0135"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-136",
@@ -4621,7 +4756,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0136"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-137",
@@ -4655,7 +4791,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0137"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-138",
@@ -4689,7 +4826,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0138"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-139",
@@ -4723,7 +4861,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0139"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-140",
@@ -4757,7 +4896,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0140"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-141",
@@ -4791,7 +4931,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0141"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-142",
@@ -4825,7 +4966,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0142"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-143",
@@ -4859,7 +5001,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0143"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-144",
@@ -4893,7 +5036,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0144"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-145",
@@ -4927,7 +5071,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0145"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-146",
@@ -4961,7 +5106,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0146"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-147",
@@ -4995,7 +5141,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0147"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-148",
@@ -5029,7 +5176,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0148"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-149",
@@ -5063,7 +5211,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0149"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-150",
@@ -5097,7 +5246,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0150"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-151",
@@ -5131,7 +5281,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0151"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-152",
@@ -5165,7 +5316,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0152"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-153",
@@ -5199,7 +5351,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0153"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-154",
@@ -5233,7 +5386,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0154"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-155",
@@ -5267,7 +5421,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0155"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-156",
@@ -5301,7 +5456,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0156"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-157",
@@ -5335,7 +5491,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0157"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-158",
@@ -5369,7 +5526,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0158"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-159",
@@ -5403,11 +5561,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0159"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-160",
-    "slug": "高频词汇记忆",
+    "slug": "high-freq-vocab-memory-cet4-case-160",
     "title": "高频词汇记忆训练案例",
     "summary": "基于 介词搭配 in 的 高频词汇记忆 案例。",
     "scenario": "某考生需要解决 高频词汇记忆 问题。考点：介词搭配 in。要求：分析问题、给出方法、提供示例。",
@@ -5437,11 +5596,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0160"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-161",
-    "slug": "词义辨析",
+    "slug": "word-meaning-discrimination-cet4-case-161",
     "title": "词义辨析训练案例",
     "summary": "基于 介词搭配 on 的 词义辨析 案例。",
     "scenario": "某考生需要解决 词义辨析 问题。考点：介词搭配 on。要求：分析问题、给出方法、提供示例。",
@@ -5471,11 +5631,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0161"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-162",
-    "slug": "长难句拆解",
+    "slug": "long-sentence-parsing-cet4-case-162",
     "title": "长难句拆解训练案例",
     "summary": "基于 介词搭配 for 的 长难句拆解 案例。",
     "scenario": "某考生需要解决 长难句拆解 问题。考点：介词搭配 for。要求：分析问题、给出方法、提供示例。",
@@ -5505,11 +5666,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0162"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-163",
-    "slug": "选词填空解题",
+    "slug": "banked-cloze-solving-cet4-case-163",
     "title": "选词填空解题训练案例",
     "summary": "基于 介词搭配 with 的 选词填空解题 案例。",
     "scenario": "某考生需要解决 选词填空解题 问题。考点：介词搭配 with。要求：分析问题、给出方法、提供示例。",
@@ -5539,11 +5701,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0163"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-164",
-    "slug": "阅读理解定位",
+    "slug": "reading-comprehension-locating-cet4-case-164",
     "title": "阅读理解定位训练案例",
     "summary": "基于 介词搭配 by 的 阅读理解定位 案例。",
     "scenario": "某考生需要解决 阅读理解定位 问题。考点：介词搭配 by。要求：分析问题、给出方法、提供示例。",
@@ -5573,11 +5736,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0164"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-165",
-    "slug": "长篇阅读匹配",
+    "slug": "long-reading-matching-case-cet4-case-165",
     "title": "长篇阅读匹配训练案例",
     "summary": "基于 介词搭配 of 的 长篇阅读匹配 案例。",
     "scenario": "某考生需要解决 长篇阅读匹配 问题。考点：介词搭配 of。要求：分析问题、给出方法、提供示例。",
@@ -5607,11 +5771,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0165"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-166",
-    "slug": "听力文本预测",
+    "slug": "listening-script-prediction-cet4-case-166",
     "title": "听力文本预测训练案例",
     "summary": "基于 介词搭配 to 的 听力文本预测 案例。",
     "scenario": "某考生需要解决 听力文本预测 问题。考点：介词搭配 to。要求：分析问题、给出方法、提供示例。",
@@ -5641,11 +5806,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0166"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-167",
-    "slug": "翻译表达优化",
+    "slug": "translation-expression-polish-cet4-case-167",
     "title": "翻译表达优化训练案例",
     "summary": "基于 习语 a piece of cake 的 翻译表达优化 案例。",
     "scenario": "某考生需要解决 翻译表达优化 问题。考点：习语 a piece of cake。要求：分析问题、给出方法、提供示例。",
@@ -5675,11 +5841,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0167"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-168",
-    "slug": "写作开头段",
+    "slug": "writing-intro-paragraph-cet4-case-168",
     "title": "写作开头段训练案例",
     "summary": "基于 习语 once in a while 的 写作开头段 案例。",
     "scenario": "某考生需要解决 写作开头段 问题。考点：习语 once in a while。要求：分析问题、给出方法、提供示例。",
@@ -5709,11 +5876,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0168"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-169",
-    "slug": "写作主体段",
+    "slug": "writing-body-paragraph-cet4-case-169",
     "title": "写作主体段训练案例",
     "summary": "基于 习语 on the other hand 的 写作主体段 案例。",
     "scenario": "某考生需要解决 写作主体段 问题。考点：习语 on the other hand。要求：分析问题、给出方法、提供示例。",
@@ -5743,11 +5911,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0169"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-170",
-    "slug": "写作结尾段",
+    "slug": "writing-closing-paragraph-cet4-case-170",
     "title": "写作结尾段训练案例",
     "summary": "基于 习语 by the way 的 写作结尾段 案例。",
     "scenario": "某考生需要解决 写作结尾段 问题。考点：习语 by the way。要求：分析问题、给出方法、提供示例。",
@@ -5777,11 +5946,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0170"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-171",
-    "slug": "图表作文",
+    "slug": "chart-essay-cet4-case-171",
     "title": "图表作文训练案例",
     "summary": "基于 习语 in a word 的 图表作文 案例。",
     "scenario": "某考生需要解决 图表作文 问题。考点：习语 in a word。要求：分析问题、给出方法、提供示例。",
@@ -5811,11 +5981,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0171"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-172",
-    "slug": "议论文",
+    "slug": "argumentative-essay-cet4-case-172",
     "title": "议论文训练案例",
     "summary": "基于 一般现在时 的 议论文 案例。",
     "scenario": "某考生需要解决 议论文 问题。考点：一般现在时。要求：分析问题、给出方法、提供示例。",
@@ -5845,11 +6016,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0172"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-173",
-    "slug": "校园主题",
+    "slug": "campus-topic-cet4-case-173",
     "title": "校园主题训练案例",
     "summary": "基于 一般过去时 的 校园主题 案例。",
     "scenario": "某考生需要解决 校园主题 问题。考点：一般过去时。要求：分析问题、给出方法、提供示例。",
@@ -5879,11 +6051,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0173"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-174",
-    "slug": "科技主题",
+    "slug": "tech-topic-cet4-case-174",
     "title": "科技主题训练案例",
     "summary": "基于 一般将来时 的 科技主题 案例。",
     "scenario": "某考生需要解决 科技主题 问题。考点：一般将来时。要求：分析问题、给出方法、提供示例。",
@@ -5913,11 +6086,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0174"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-175",
-    "slug": "环境主题",
+    "slug": "environment-topic-cet4-case-175",
     "title": "环境主题训练案例",
     "summary": "基于 现在进行时 的 环境主题 案例。",
     "scenario": "某考生需要解决 环境主题 问题。考点：现在进行时。要求：分析问题、给出方法、提供示例。",
@@ -5947,11 +6121,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0175"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-176",
-    "slug": "中国文化翻译",
+    "slug": "chinese-culture-translation-cet4-case-176",
     "title": "中国文化翻译训练案例",
     "summary": "基于 过去进行时 的 中国文化翻译 案例。",
     "scenario": "某考生需要解决 中国文化翻译 问题。考点：过去进行时。要求：分析问题、给出方法、提供示例。",
@@ -5981,11 +6156,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0176"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-177",
-    "slug": "错题复盘",
+    "slug": "mistake-retrospective-cet4-case-177",
     "title": "错题复盘训练案例",
     "summary": "基于 现在完成时 的 错题复盘 案例。",
     "scenario": "某考生需要解决 错题复盘 问题。考点：现在完成时。要求：分析问题、给出方法、提供示例。",
@@ -6015,11 +6191,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0177"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-178",
-    "slug": "模拟卷时间分配",
+    "slug": "mock-exam-time-allocation-cet4-case-178",
     "title": "模拟卷时间分配训练案例",
     "summary": "基于 过去完成时 的 模拟卷时间分配 案例。",
     "scenario": "某考生需要解决 模拟卷时间分配 问题。考点：过去完成时。要求：分析问题、给出方法、提供示例。",
@@ -6049,11 +6226,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0178"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-179",
-    "slug": "考前冲刺",
+    "slug": "pre-exam-sprint-cet4-case-179",
     "title": "考前冲刺训练案例",
     "summary": "基于 将来完成时 的 考前冲刺 案例。",
     "scenario": "某考生需要解决 考前冲刺 问题。考点：将来完成时。要求：分析问题、给出方法、提供示例。",
@@ -6083,11 +6261,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0179"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-180",
-    "slug": "听力对话",
+    "slug": "listening-conversations-cet4-case-180",
     "title": "听力对话训练案例",
     "summary": "基于 被动语态 的 听力对话 案例。",
     "scenario": "某考生需要解决 听力对话 问题。考点：被动语态。要求：分析问题、给出方法、提供示例。",
@@ -6117,11 +6296,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0180"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-181",
-    "slug": "听力短文",
+    "slug": "listening-passages-cet4-case-181",
     "title": "听力短文训练案例",
     "summary": "基于 主动转被动 的 听力短文 案例。",
     "scenario": "某考生需要解决 听力短文 问题。考点：主动转被动。要求：分析问题、给出方法、提供示例。",
@@ -6151,11 +6331,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0181"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-182",
-    "slug": "听力讲座",
+    "slug": "listening-lectures-cet4-case-182",
     "title": "听力讲座训练案例",
     "summary": "基于 不定式 的 听力讲座 案例。",
     "scenario": "某考生需要解决 听力讲座 问题。考点：不定式。要求：分析问题、给出方法、提供示例。",
@@ -6185,11 +6366,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0182"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-183",
-    "slug": "翻译主语处理",
+    "slug": "translation-subject-handling-cet4-case-183",
     "title": "翻译主语处理训练案例",
     "summary": "基于 动名词 的 翻译主语处理 案例。",
     "scenario": "某考生需要解决 翻译主语处理 问题。考点：动名词。要求：分析问题、给出方法、提供示例。",
@@ -6219,11 +6401,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0183"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-184",
-    "slug": "翻译时态处理",
+    "slug": "translation-tense-handling-cet4-case-184",
     "title": "翻译时态处理训练案例",
     "summary": "基于 分词 的 翻译时态处理 案例。",
     "scenario": "某考生需要解决 翻译时态处理 问题。考点：分词。要求：分析问题、给出方法、提供示例。",
@@ -6253,11 +6436,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0184"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-185",
-    "slug": "翻译从句处理",
+    "slug": "translation-clause-handling-cet4-case-185",
     "title": "翻译从句处理训练案例",
     "summary": "基于 现在分词 的 翻译从句处理 案例。",
     "scenario": "某考生需要解决 翻译从句处理 问题。考点：现在分词。要求：分析问题、给出方法、提供示例。",
@@ -6287,11 +6471,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0185"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-186",
-    "slug": "写作句型运用",
+    "slug": "writing-sentence-pattern-use-cet4-case-186",
     "title": "写作句型运用训练案例",
     "summary": "基于 过去分词 的 写作句型运用 案例。",
     "scenario": "某考生需要解决 写作句型运用 问题。考点：过去分词。要求：分析问题、给出方法、提供示例。",
@@ -6321,11 +6506,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0186"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-187",
-    "slug": "写作模板套用",
+    "slug": "writing-template-application-cet4-case-187",
     "title": "写作模板套用训练案例",
     "summary": "基于 分词作定语 的 写作模板套用 案例。",
     "scenario": "某考生需要解决 写作模板套用 问题。考点：分词作定语。要求：分析问题、给出方法、提供示例。",
@@ -6355,11 +6541,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0187"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-188",
-    "slug": "阅读主旨题",
+    "slug": "reading-main-idea-questions-cet4-case-188",
     "title": "阅读主旨题训练案例",
     "summary": "基于 分词作状语 的 阅读主旨题 案例。",
     "scenario": "某考生需要解决 阅读主旨题 问题。考点：分词作状语。要求：分析问题、给出方法、提供示例。",
@@ -6389,11 +6576,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0188"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-189",
-    "slug": "阅读细节题",
+    "slug": "reading-detail-questions-cet4-case-189",
     "title": "阅读细节题训练案例",
     "summary": "基于 定语从句概述 的 阅读细节题 案例。",
     "scenario": "某考生需要解决 阅读细节题 问题。考点：定语从句概述。要求：分析问题、给出方法、提供示例。",
@@ -6423,11 +6611,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0189"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-190",
-    "slug": "阅读推理题",
+    "slug": "reading-inference-questions-cet4-case-190",
     "title": "阅读推理题训练案例",
     "summary": "基于 关系代词 who 的 阅读推理题 案例。",
     "scenario": "某考生需要解决 阅读推理题 问题。考点：关系代词 who。要求：分析问题、给出方法、提供示例。",
@@ -6457,11 +6646,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0190"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-191",
-    "slug": "阅读词义题",
+    "slug": "reading-word-meaning-questions-cet4-case-191",
     "title": "阅读词义题训练案例",
     "summary": "基于 关系代词 which 的 阅读词义题 案例。",
     "scenario": "某考生需要解决 阅读词义题 问题。考点：关系代词 which。要求：分析问题、给出方法、提供示例。",
@@ -6491,11 +6681,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0191"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-192",
-    "slug": "阅读态度题",
+    "slug": "reading-attitude-questions-cet4-case-192",
     "title": "阅读态度题训练案例",
     "summary": "基于 关系代词 that 的 阅读态度题 案例。",
     "scenario": "某考生需要解决 阅读态度题 问题。考点：关系代词 that。要求：分析问题、给出方法、提供示例。",
@@ -6525,11 +6716,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0192"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-193",
-    "slug": "选词词性判断",
+    "slug": "banked-cloze-pos-judgement-cet4-case-193",
     "title": "选词词性判断训练案例",
     "summary": "基于 关系副词 where 的 选词词性判断 案例。",
     "scenario": "某考生需要解决 选词词性判断 问题。考点：关系副词 where。要求：分析问题、给出方法、提供示例。",
@@ -6559,11 +6751,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0193"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-194",
-    "slug": "选词上下文逻辑",
+    "slug": "banked-cloze-context-logic-cet4-case-194",
     "title": "选词上下文逻辑训练案例",
     "summary": "基于 关系副词 when 的 选词上下文逻辑 案例。",
     "scenario": "某考生需要解决 选词上下文逻辑 问题。考点：关系副词 when。要求：分析问题、给出方法、提供示例。",
@@ -6593,11 +6786,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0194"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-195",
-    "slug": "长篇关键词定位",
+    "slug": "long-reading-keyword-locating-cet4-case-195",
     "title": "长篇关键词定位训练案例",
     "summary": "基于 关系副词 why 的 长篇关键词定位 案例。",
     "scenario": "某考生需要解决 长篇关键词定位 问题。考点：关系副词 why。要求：分析问题、给出方法、提供示例。",
@@ -6627,11 +6821,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0195"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-196",
-    "slug": "长篇同义替换",
+    "slug": "long-reading-paraphrase-case-cet4-case-196",
     "title": "长篇同义替换训练案例",
     "summary": "基于 限制性定语从句 的 长篇同义替换 案例。",
     "scenario": "某考生需要解决 长篇同义替换 问题。考点：限制性定语从句。要求：分析问题、给出方法、提供示例。",
@@ -6661,11 +6856,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0196"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-197",
-    "slug": "短语搭配运用",
+    "slug": "phrase-collocation-usage-cet4-case-197",
     "title": "短语搭配运用训练案例",
     "summary": "基于 非限制性定语从句 的 短语搭配运用 案例。",
     "scenario": "某考生需要解决 短语搭配运用 问题。考点：非限制性定语从句。要求：分析问题、给出方法、提供示例。",
@@ -6695,11 +6891,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0197"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-198",
-    "slug": "形近词辨析",
+    "slug": "similar-word-discrimination-cet4-case-198",
     "title": "形近词辨析训练案例",
     "summary": "基于 主语从句 的 形近词辨析 案例。",
     "scenario": "某考生需要解决 形近词辨析 问题。考点：主语从句。要求：分析问题、给出方法、提供示例。",
@@ -6729,11 +6926,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0198"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-199",
-    "slug": "近义词辨析",
+    "slug": "synonym-discrimination-cet4-case-199",
     "title": "近义词辨析训练案例",
     "summary": "基于 宾语从句 的 近义词辨析 案例。",
     "scenario": "某考生需要解决 近义词辨析 问题。考点：宾语从句。要求：分析问题、给出方法、提供示例。",
@@ -6763,11 +6961,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0199"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-200",
-    "slug": "词根词缀记忆",
+    "slug": "root-affix-memory-cet4-case-200",
     "title": "词根词缀记忆训练案例",
     "summary": "基于 表语从句 的 词根词缀记忆 案例。",
     "scenario": "某考生需要解决 词根词缀记忆 问题。考点：表语从句。要求：分析问题、给出方法、提供示例。",
@@ -6797,11 +6996,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0200"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-201",
-    "slug": "语法时态复习",
+    "slug": "grammar-tense-review-cet4-case-201",
     "title": "语法时态复习训练案例",
     "summary": "基于 同位语从句 的 语法时态复习 案例。",
     "scenario": "某考生需要解决 语法时态复习 问题。考点：同位语从句。要求：分析问题、给出方法、提供示例。",
@@ -6831,11 +7031,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0201"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-202",
-    "slug": "语法从句复习",
+    "slug": "grammar-clause-review-cet4-case-202",
     "title": "语法从句复习训练案例",
     "summary": "基于 时间状语从句 的 语法从句复习 案例。",
     "scenario": "某考生需要解决 语法从句复习 问题。考点：时间状语从句。要求：分析问题、给出方法、提供示例。",
@@ -6865,11 +7066,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0202"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-203",
-    "slug": "语法非谓语复习",
+    "slug": "grammar-non-finite-review-cet4-case-203",
     "title": "语法非谓语复习训练案例",
     "summary": "基于 原因状语从句 的 语法非谓语复习 案例。",
     "scenario": "某考生需要解决 语法非谓语复习 问题。考点：原因状语从句。要求：分析问题、给出方法、提供示例。",
@@ -6899,11 +7101,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0203"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-204",
-    "slug": "语法虚拟语气",
+    "slug": "grammar-subjunctive-mood-cet4-case-204",
     "title": "语法虚拟语气训练案例",
     "summary": "基于 条件状语从句 的 语法虚拟语气 案例。",
     "scenario": "某考生需要解决 语法虚拟语气 问题。考点：条件状语从句。要求：分析问题、给出方法、提供示例。",
@@ -6933,11 +7136,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0204"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-205",
-    "slug": "语法倒装强调",
+    "slug": "grammar-inversion-emphasis-cet4-case-205",
     "title": "语法倒装强调训练案例",
     "summary": "基于 让步状语从句 的 语法倒装强调 案例。",
     "scenario": "某考生需要解决 语法倒装强调 问题。考点：让步状语从句。要求：分析问题、给出方法、提供示例。",
@@ -6967,11 +7171,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0205"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-206",
-    "slug": "写作连接词",
+    "slug": "writing-linking-words-cet4-case-206",
     "title": "写作连接词训练案例",
     "summary": "基于 目的状语从句 的 写作连接词 案例。",
     "scenario": "某考生需要解决 写作连接词 问题。考点：目的状语从句。要求：分析问题、给出方法、提供示例。",
@@ -7001,11 +7206,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0206"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-207",
-    "slug": "写作高级句型",
+    "slug": "writing-advanced-sentences-cet4-case-207",
     "title": "写作高级句型训练案例",
     "summary": "基于 结果状语从句 的 写作高级句型 案例。",
     "scenario": "某考生需要解决 写作高级句型 问题。考点：结果状语从句。要求：分析问题、给出方法、提供示例。",
@@ -7035,11 +7241,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0207"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-208",
-    "slug": "写作高级词汇",
+    "slug": "writing-advanced-vocab-cet4-case-208",
     "title": "写作高级词汇训练案例",
     "summary": "基于 方式状语从句 的 写作高级词汇 案例。",
     "scenario": "某考生需要解决 写作高级词汇 问题。考点：方式状语从句。要求：分析问题、给出方法、提供示例。",
@@ -7069,11 +7276,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0208"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-209",
-    "slug": "写作审题",
+    "slug": "writing-prompt-analysis-cet4-case-209",
     "title": "写作审题训练案例",
     "summary": "基于 虚拟语气概述 的 写作审题 案例。",
     "scenario": "某考生需要解决 写作审题 问题。考点：虚拟语气概述。要求：分析问题、给出方法、提供示例。",
@@ -7103,11 +7311,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0209"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-210",
-    "slug": "写作列提纲",
+    "slug": "writing-outlining-cet4-case-210",
     "title": "写作列提纲训练案例",
     "summary": "基于 虚拟条件句 的 写作列提纲 案例。",
     "scenario": "某考生需要解决 写作列提纲 问题。考点：虚拟条件句。要求：分析问题、给出方法、提供示例。",
@@ -7137,11 +7346,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0210"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-211",
-    "slug": "写作修改",
+    "slug": "writing-revision-cet4-case-211",
     "title": "写作修改训练案例",
     "summary": "基于 虚拟 wish 的 写作修改 案例。",
     "scenario": "某考生需要解决 写作修改 问题。考点：虚拟 wish。要求：分析问题、给出方法、提供示例。",
@@ -7171,11 +7381,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0211"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-212",
-    "slug": "翻译中译英",
+    "slug": "translation-zh-to-en-cet4-case-212",
     "title": "翻译中译英训练案例",
     "summary": "基于 虚拟 suggest 的 翻译中译英 案例。",
     "scenario": "某考生需要解决 翻译中译英 问题。考点：虚拟 suggest。要求：分析问题、给出方法、提供示例。",
@@ -7205,11 +7416,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0212"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-213",
-    "slug": "翻译中国文化",
+    "slug": "translation-chinese-culture-cet4-case-213",
     "title": "翻译中国文化训练案例",
     "summary": "基于 部分倒装 的 翻译中国文化 案例。",
     "scenario": "某考生需要解决 翻译中国文化 问题。考点：部分倒装。要求：分析问题、给出方法、提供示例。",
@@ -7239,11 +7451,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0213"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-214",
-    "slug": "翻译校园生活",
+    "slug": "translation-campus-life-cet4-case-214",
     "title": "翻译校园生活训练案例",
     "summary": "基于 完全倒装 的 翻译校园生活 案例。",
     "scenario": "某考生需要解决 翻译校园生活 问题。考点：完全倒装。要求：分析问题、给出方法、提供示例。",
@@ -7273,11 +7486,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0214"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-215",
-    "slug": "翻译科技",
+    "slug": "translation-science-tech-cet4-case-215",
     "title": "翻译科技训练案例",
     "summary": "基于 强调句 it is 的 翻译科技 案例。",
     "scenario": "某考生需要解决 翻译科技 问题。考点：强调句 it is。要求：分析问题、给出方法、提供示例。",
@@ -7307,11 +7521,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0215"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-216",
-    "slug": "翻译环境",
+    "slug": "translation-environment-cet4-case-216",
     "title": "翻译环境训练案例",
     "summary": "基于 主谓一致原则 的 翻译环境 案例。",
     "scenario": "某考生需要解决 翻译环境 问题。考点：主谓一致原则。要求：分析问题、给出方法、提供示例。",
@@ -7341,11 +7556,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0216"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-217",
-    "slug": "翻译社会",
+    "slug": "translation-society-cet4-case-217",
     "title": "翻译社会训练案例",
     "summary": "基于 长难句主干 的 翻译社会 案例。",
     "scenario": "某考生需要解决 翻译社会 问题。考点：长难句主干。要求：分析问题、给出方法、提供示例。",
@@ -7375,11 +7591,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0217"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-218",
-    "slug": "听力校园场景",
+    "slug": "listening-campus-scenario-cet4-case-218",
     "title": "听力校园场景训练案例",
     "summary": "基于 长难句从句识别 的 听力校园场景 案例。",
     "scenario": "某考生需要解决 听力校园场景 问题。考点：长难句从句识别。要求：分析问题、给出方法、提供示例。",
@@ -7409,11 +7626,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0218"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-219",
-    "slug": "听力旅游场景",
+    "slug": "listening-travel-scenario-cet4-case-219",
     "title": "听力旅游场景训练案例",
     "summary": "基于 长难句拆分 的 听力旅游场景 案例。",
     "scenario": "某考生需要解决 听力旅游场景 问题。考点：长难句拆分。要求：分析问题、给出方法、提供示例。",
@@ -7443,11 +7661,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0219"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-220",
-    "slug": "听力购物场景",
+    "slug": "listening-shopping-scenario-cet4-case-220",
     "title": "听力购物场景训练案例",
     "summary": "基于 长难句翻译 的 听力购物场景 案例。",
     "scenario": "某考生需要解决 听力购物场景 问题。考点：长难句翻译。要求：分析问题、给出方法、提供示例。",
@@ -7477,11 +7696,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0220"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-221",
-    "slug": "听力工作场景",
+    "slug": "listening-workplace-scenario-cet4-case-221",
     "title": "听力工作场景训练案例",
     "summary": "基于 选词填空定义 的 听力工作场景 案例。",
     "scenario": "某考生需要解决 听力工作场景 问题。考点：选词填空定义。要求：分析问题、给出方法、提供示例。",
@@ -7511,11 +7731,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0221"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-222",
-    "slug": "错题本整理",
+    "slug": "mistake-notebook-organization-cet4-case-222",
     "title": "错题本整理训练案例",
     "summary": "基于 选词填空题型 的 错题本整理 案例。",
     "scenario": "某考生需要解决 错题本整理 问题。考点：选词填空题型。要求：分析问题、给出方法、提供示例。",
@@ -7545,11 +7766,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0222"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-223",
-    "slug": "错题分类",
+    "slug": "mistake-classification-cet4-case-223",
     "title": "错题分类训练案例",
     "summary": "基于 选词填空词性判断 的 错题分类 案例。",
     "scenario": "某考生需要解决 错题分类 问题。考点：选词填空词性判断。要求：分析问题、给出方法、提供示例。",
@@ -7579,11 +7801,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0223"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-224",
-    "slug": "错因分析",
+    "slug": "error-cause-analysis-cet4-case-224",
     "title": "错因分析训练案例",
     "summary": "基于 名词判断 的 错因分析 案例。",
     "scenario": "某考生需要解决 错因分析 问题。考点：名词判断。要求：分析问题、给出方法、提供示例。",
@@ -7613,11 +7836,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0224"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-225",
-    "slug": "薄弱项提升",
+    "slug": "weak-point-improvement-cet4-case-225",
     "title": "薄弱项提升训练案例",
     "summary": "基于 动词判断 的 薄弱项提升 案例。",
     "scenario": "某考生需要解决 薄弱项提升 问题。考点：动词判断。要求：分析问题、给出方法、提供示例。",
@@ -7647,11 +7871,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0225"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-226",
-    "slug": "模拟卷听力",
+    "slug": "mock-exam-listening-cet4-case-226",
     "title": "模拟卷听力训练案例",
     "summary": "基于 形容词判断 的 模拟卷听力 案例。",
     "scenario": "某考生需要解决 模拟卷听力 问题。考点：形容词判断。要求：分析问题、给出方法、提供示例。",
@@ -7681,11 +7906,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0226"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-227",
-    "slug": "模拟卷阅读",
+    "slug": "mock-exam-reading-cet4-case-227",
     "title": "模拟卷阅读训练案例",
     "summary": "基于 副词判断 的 模拟卷阅读 案例。",
     "scenario": "某考生需要解决 模拟卷阅读 问题。考点：副词判断。要求：分析问题、给出方法、提供示例。",
@@ -7715,11 +7941,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0227"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-228",
-    "slug": "模拟卷翻译",
+    "slug": "mock-exam-translation-cet4-case-228",
     "title": "模拟卷翻译训练案例",
     "summary": "基于 选词填空上下文 的 模拟卷翻译 案例。",
     "scenario": "某考生需要解决 模拟卷翻译 问题。考点：选词填空上下文。要求：分析问题、给出方法、提供示例。",
@@ -7749,11 +7976,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0228"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-229",
-    "slug": "模拟卷写作",
+    "slug": "mock-exam-writing-cet4-case-229",
     "title": "模拟卷写作训练案例",
     "summary": "基于 选词填空逻辑关系 的 模拟卷写作 案例。",
     "scenario": "某考生需要解决 模拟卷写作 问题。考点：选词填空逻辑关系。要求：分析问题、给出方法、提供示例。",
@@ -7783,11 +8011,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0229"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-230",
-    "slug": "考前心态",
+    "slug": "pre-exam-mindset-cet4-case-230",
     "title": "考前心态训练案例",
     "summary": "基于 选词填空解题步骤 的 考前心态 案例。",
     "scenario": "某考生需要解决 考前心态 问题。考点：选词填空解题步骤。要求：分析问题、给出方法、提供示例。",
@@ -7817,11 +8046,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0230"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-231",
-    "slug": "考前作息",
+    "slug": "pre-exam-schedule-cet4-case-231",
     "title": "考前作息训练案例",
     "summary": "基于 选词填空时间控制 的 考前作息 案例。",
     "scenario": "某考生需要解决 考前作息 问题。考点：选词填空时间控制。要求：分析问题、给出方法、提供示例。",
@@ -7851,11 +8081,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0231"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-232",
-    "slug": "考前物品",
+    "slug": "pre-exam-checklist-cet4-case-232",
     "title": "考前物品训练案例",
     "summary": "基于 选词填空常见错误 的 考前物品 案例。",
     "scenario": "某考生需要解决 考前物品 问题。考点：选词填空常见错误。要求：分析问题、给出方法、提供示例。",
@@ -7885,11 +8116,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0232"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-233",
-    "slug": "考场应急",
+    "slug": "exam-day-contingency-cet4-case-233",
     "title": "考场应急训练案例",
     "summary": "基于 选词填空词义辨析 的 考场应急 案例。",
     "scenario": "某考生需要解决 考场应急 问题。考点：选词填空词义辨析。要求：分析问题、给出方法、提供示例。",
@@ -7919,11 +8151,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0233"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-234",
-    "slug": "四级报名流程",
+    "slug": "cet4-registration-process-cet4-case-234",
     "title": "四级报名流程训练案例",
     "summary": "基于 选词填空固定搭配 的 四级报名流程 案例。",
     "scenario": "某考生需要解决 四级报名流程 问题。考点：选词填空固定搭配。要求：分析问题、给出方法、提供示例。",
@@ -7953,11 +8186,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0234"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-235",
-    "slug": "四级准考证",
+    "slug": "cet4-admission-ticket-cet4-case-235",
     "title": "四级准考证训练案例",
     "summary": "基于 选词填空技巧总结 的 四级准考证 案例。",
     "scenario": "某考生需要解决 四级准考证 问题。考点：选词填空技巧总结。要求：分析问题、给出方法、提供示例。",
@@ -7987,11 +8221,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0235"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-236",
-    "slug": "四级考场规则",
+    "slug": "cet4-exam-room-rules-cet4-case-236",
     "title": "四级考场规则训练案例",
     "summary": "基于 阅读理解定义 的 四级考场规则 案例。",
     "scenario": "某考生需要解决 四级考场规则 问题。考点：阅读理解定义。要求：分析问题、给出方法、提供示例。",
@@ -8021,11 +8256,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0236"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-237",
-    "slug": "四级成绩查询",
+    "slug": "cet4-score-lookup-cet4-case-237",
     "title": "四级成绩查询训练案例",
     "summary": "基于 阅读理解题型 的 四级成绩查询 案例。",
     "scenario": "某考生需要解决 四级成绩查询 问题。考点：阅读理解题型。要求：分析问题、给出方法、提供示例。",
@@ -8055,11 +8291,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0237"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-238",
-    "slug": "词汇联想记忆",
+    "slug": "vocab-associative-memory-cet4-case-238",
     "title": "词汇联想记忆训练案例",
     "summary": "基于 主旨题识别 的 词汇联想记忆 案例。",
     "scenario": "某考生需要解决 词汇联想记忆 问题。考点：主旨题识别。要求：分析问题、给出方法、提供示例。",
@@ -8089,11 +8326,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0238"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-239",
-    "slug": "词汇词根记忆",
+    "slug": "vocab-root-memory-cet4-case-239",
     "title": "词汇词根记忆训练案例",
     "summary": "基于 主旨题解题 的 词汇词根记忆 案例。",
     "scenario": "某考生需要解决 词汇词根记忆 问题。考点：主旨题解题。要求：分析问题、给出方法、提供示例。",
@@ -8123,11 +8361,12 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0239"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "cet4-case-240",
-    "slug": "词汇词缀记忆",
+    "slug": "vocab-affix-memory-cet4-case-240",
     "title": "词汇词缀记忆训练案例",
     "summary": "基于 细节定位 的 词汇词缀记忆 案例。",
     "scenario": "某考生需要解决 词汇词缀记忆 问题。考点：细节定位。要求：分析问题、给出方法、提供示例。",
@@ -8157,7 +8396,8 @@
     "duration": 25,
     "knowledgePointIds": [
       "cet4-kp-0240"
-    ]
+    ],
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-241",
@@ -8177,7 +8417,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过听力掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "听力案例241"
+    "slug": "听力案例241",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-242",
@@ -8197,7 +8438,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词汇掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词汇案例242"
+    "slug": "词汇案例242",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-243",
@@ -8217,7 +8459,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词汇掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词汇案例243"
+    "slug": "词汇案例243",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-244",
@@ -8237,7 +8480,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过阅读掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "阅读案例244"
+    "slug": "阅读案例244",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-245",
@@ -8257,7 +8501,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过快速阅读掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "快速阅读案例245"
+    "slug": "快速阅读案例245",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-246",
@@ -8277,7 +8522,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词汇掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词汇案例246"
+    "slug": "词汇案例246",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-247",
@@ -8297,7 +8543,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词汇掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词汇案例247"
+    "slug": "词汇案例247",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-248",
@@ -8317,7 +8564,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过写作掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "写作案例248"
+    "slug": "写作案例248",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-249",
@@ -8337,7 +8585,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过听力掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "听力案例249"
+    "slug": "听力案例249",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-250",
@@ -8357,7 +8606,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过快速阅读掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "快速阅读案例250"
+    "slug": "快速阅读案例250",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-251",
@@ -8377,7 +8627,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过翻译掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "翻译案例251"
+    "slug": "翻译案例251",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-252",
@@ -8397,7 +8648,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过听力掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "听力案例252"
+    "slug": "听力案例252",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-253",
@@ -8417,7 +8669,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过匹配掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "匹配案例253"
+    "slug": "匹配案例253",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-254",
@@ -8437,7 +8690,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过听力掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "听力案例254"
+    "slug": "听力案例254",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-255",
@@ -8457,7 +8711,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过阅读掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "阅读案例255"
+    "slug": "阅读案例255",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-256",
@@ -8477,7 +8732,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过选词掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "选词案例256"
+    "slug": "选词案例256",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-257",
@@ -8497,7 +8753,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过写作掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "写作案例257"
+    "slug": "写作案例257",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-258",
@@ -8517,7 +8774,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过选词掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "选词案例258"
+    "slug": "选词案例258",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-259",
@@ -8537,7 +8795,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词汇掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词汇案例259"
+    "slug": "词汇案例259",
+    "editorialStatus": "draft"
   },
   {
     "id": "en-case-260",
@@ -8557,6 +8816,20 @@
     "backgroundMarkdown": "# 案例背景\n\n通过快速阅读掌握CET4",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 训练\n3. **练习**: 实践\n4. **检查**: 验证",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "快速阅读案例260"
+    "slug": "快速阅读案例260",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "case-english-cet4-workshop",
+    "slug": "workshop-english-cet4",
+    "title": "用上下文判断转折后的态度",
+    "summary": "用英文回答 Mia 在哪里学习，并引用能解释选择的短语。",
+    "difficulty": "medium",
+    "tags": [],
+    "backgroundMarkdown": "读短文：The library extended its opening hours. However, Mia still studies at home because the last bus leaves early.",
+    "tasksMarkdown": "用英文回答 Mia 在哪里学习，并引用能解释选择的短语。",
+    "referenceMarkdown": "She studies at home. 理由是 “the last bus leaves early”。However 提示后句与延长开放时间带来的预期不同。不能据此推断她不喜欢图书馆。",
+    "knowledgePoints": [],
+    "estimatedMinutes": 15
   }
 ]

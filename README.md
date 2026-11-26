@@ -1,62 +1,29 @@
-# module-english-cet4
+# 英语四级备考 · OpenSkill Galaxy
 
 OpenSkill Galaxy · **英语四级备考** 模块
-
 面向准备大学英语四级考试的学生，提供词汇、语法、阅读理解、长篇阅读、翻译、写作、听力文本训练、模拟考试、错题复习和备考路线的静态学习模块。
+本模块题库用于模拟练习。
 
-**重要声明**：所有题目均为原创模拟练习（source_type = `curated-generated`），不使用官方真题原文，不声称题目来自官方真题，不生成侵权材料。
+[开始学习](https://openskill-galaxy.github.io/module-english-cet4/) · [学习路线](https://openskill-galaxy.github.io/module-english-cet4/?page=%2Froutes) · [题库练习](https://openskill-galaxy.github.io/module-english-cet4/?page=%2Fquestions) · [案例训练](https://openskill-galaxy.github.io/module-english-cet4/?page=%2Fcases) · [返回主站](https://openskill-galaxy.github.io/)
 
-## 访问地址
-
-- 线上：https://openskill-galaxy.github.io/module-english-cet4/
-- 仓库：https://github.com/openskill-galaxy/module-english-cet4
-- 总入口站：https://openskill-galaxy.github.io/
-
-## 技术栈
-
-Vite + React + TypeScript + Tailwind CSS + React Router + Zustand + Fuse.js + 静态 JSON + GitHub Actions Pages。无后端、无数据库、不调用 AI API。
-
-## 数据规模
-
-| 数据集 | 数量 |
-|---|---|
-| courses | 14 |
-| lessons | 185 |
-| knowledge-points | 820 |
-| questions | 3500（7 题型：single=1200, multiple=300, judge=300, fill=500, short=400, case_analysis=500, reading=300） |
-| cases | 240 |
-| exams | 105 |
-| routes | 31 |
-| glossary | 1240 |
-| faqs | 220 |
-| tags | 2101 |
-| search-index | 6219 |
+本模块当前公开 **3 门课、6 节讲义、24 道练习题、3 套试卷和 1 个案例**。打开课程页可进入本章练习。题库记录最近作答结果，并在到期时给出复习入口。案例可保留草稿、导出作品和收回他人评语。
 
 ## 题型说明
 
-支持 7 种题型（含四级特色的 `reading` 阅读理解题型，所有阅读短文均为原创模拟材料）：
-- single_choice（单选）：1200 道
-- multiple_choice（多选）：300 道
-- true_false（判断）：300 道
-- fill_blank（填空）：500 道
-- short_answer（简答）：400 道
-- case_analysis（案例分析）：500 道
-- reading（阅读理解）：300 道
+当前练习的题型、选项和解析见[题库](public/data/questions.json)。
 
 ## 本地开发
 
+使用 Node.js 22。课程、讲义和题库位于 [public/data](public/data/)，编辑后先校验再构建。
+
 ```bash
-npm install
-npm run dev      # 开发服务器
-npm run build    # 生产构建
-npm run preview  # 预览构建
-node scripts/validate-data.mjs  # 静态数据校验
+npm ci
+npm run dev
+node scripts/validate-data.mjs
+npm run build
+npm run preview
 ```
 
-## 部署
+`main` 分支更新后由 GitHub Actions 发布到 GitHub Pages。[模块维护说明](https://github.com/openskill-galaxy/openskill-galaxy-tools/blob/main/MODULE_WORKFLOW.md) · [发布核验](https://github.com/openskill-galaxy/openskill-galaxy-tools/blob/main/GITHUB_PAGES_DEPLOY_GUIDE.md)
 
-推送到 main 分支后，GitHub Actions 自动构建并部署到 GitHub Pages（项目站点，base = `/module-english-cet4/`）。部署前会执行 `validate-data.mjs` 校验静态数据完整性。
-
-## License
-
-MIT
+[MIT 许可](https://opensource.org/license/mit)

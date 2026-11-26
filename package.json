@@ -2,7 +2,7 @@
   "name": "openskill-module-english-cet4",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "词汇、阅读、翻译、写作、听力文本训练与模拟考试",
   "type": "module",
   "scripts": {
     "dev": "vite",

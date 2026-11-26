@@ -1,71 +1,65 @@
 [
   {
     "id": "mod-english-cet4-c-1",
-    "title": "英语四级备考 架构原理与初始化",
+    "title": "辨析近形词与动词搭配 / 时态选择与倒装结构",
     "slug": "course-1",
-    "summary": "深度探索 英语四级备考 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖词汇、近形词辨析、动词搭配、语法、时态、倒装结构。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 40,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-english-cet4-l-1",
       "mod-english-cet4-l-2"
     ],
     "tags": [
-      "英语四级",
-      "CET4",
       "词汇",
-      "阅读",
-      "翻译",
-      "写作",
-      "模拟考试",
-      "备考"
+      "近形词辨析",
+      "动词搭配",
+      "语法",
+      "时态",
+      "倒装结构"
     ]
   },
   {
     "id": "mod-english-cet4-c-2",
-    "title": "英语四级备考 核心机制与开发实战",
+    "title": "从上下文定位阅读证据 / 听力中的预判与信息提取",
     "slug": "course-2",
-    "summary": "掌握 英语四级备考 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖阅读理解、解题技巧、信息匹配、听力、应试技巧、考试常识。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 40,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-english-cet4-l-3",
       "mod-english-cet4-l-4"
     ],
     "tags": [
-      "英语四级",
-      "CET4",
-      "词汇",
-      "阅读",
-      "翻译",
-      "写作",
-      "模拟考试",
-      "备考"
+      "阅读理解",
+      "解题技巧",
+      "信息匹配",
+      "听力",
+      "应试技巧",
+      "考试常识"
     ]
   },
   {
     "id": "mod-english-cet4-c-3",
-    "title": "英语四级备考 高级优化与生产部署",
+    "title": "汉译英中的表达选择 / 写作中的句型与衔接",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖翻译、汉译英、应试技巧、写作、高分句型、常用句式。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 40,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-english-cet4-l-5",
       "mod-english-cet4-l-6"
     ],
     "tags": [
-      "英语四级",
-      "CET4",
-      "词汇",
-      "阅读",
       "翻译",
+      "汉译英",
+      "应试技巧",
       "写作",
-      "模拟考试",
-      "备考"
+      "高分句型",
+      "常用句式"
     ]
   }
 ]

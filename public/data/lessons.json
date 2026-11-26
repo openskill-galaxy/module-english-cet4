@@ -3,66 +3,90 @@
     "id": "mod-english-cet4-l-1",
     "courseId": "mod-english-cet4-c-1",
     "order": 1,
-    "title": "英语四级备考 环境依赖搭建与运行机制",
+    "title": "辨析近形词与动词搭配",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 英语四级备考 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `英语四级备考` 的开发实践中，`英语四级备考 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 英语四级备考 生产实践示例\nconsole.log(\"Initializing 英语四级备考 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括词汇、近形词辨析、动词搭配。",
+    "contentMarkdown": "## 例题1 · 近形词辨析\n\n四级词汇题：The new policy will ______ all employees, regardless of their position in the company. 选择最合适的单词填空。\n\n- A. affect\n- B. effect\n- C. infect\n- D. defect\n\n**参考答案**　A\n\naffect 是动词，意为“影响”，句中需要一个及物动词表示“新政策将影响所有员工”，故选 A。effect 通常作名词表示“效果、影响”（have an effect on），作动词时意为“实现、引起”（effect a change），不符合语境；infect 意为“感染”；defect 作名词意为“缺陷”，作动词意为“叛逃”。affect/effect 的词性辨析是四级高频考点。\n\n## 例题2 · 动词搭配\n\n词汇题：The government has taken effective measures to ______ the spread of the disease. 选择最合适的单词。\n\n- A. curb\n- B. cure\n- C. curl\n- D. cultivate\n\n**参考答案**　A\n\ncurb 意为“控制、抑制”，curb the spread of...（遏制……的传播）是新闻和四级阅读中的高频搭配，句意“政府已采取有效措施遏制疾病传播”通顺，故选 A。cure 意为“治愈”，宾语通常是疾病或病人而不是 spread（传播）；curl 意为“卷曲”；cultivate 意为“培养、耕作”，与语境相悖。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-english-cet4-q-1",
+      "mod-english-cet4-q-8"
+    ]
   },
   {
     "id": "mod-english-cet4-l-2",
     "courseId": "mod-english-cet4-c-1",
     "order": 2,
-    "title": "英语四级备考 配置文件覆盖与属性解析",
+    "title": "时态选择与倒装结构",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 英语四级备考 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `英语四级备考` 的开发实践中，`英语四级备考 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 英语四级备考 生产实践示例\nconsole.log(\"Initializing 英语四级备考 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括语法、时态、倒装结构。",
+    "contentMarkdown": "## 例题1 · 时态\n\n语法题：By the end of next month, the construction team ______ the new library. 选择正确的时态形式。\n\n- A. will have completed\n- B. has completed\n- C. will complete\n- D. had completed\n\n**参考答案**　A\n\nBy the end of next month（到下个月底为止）是将来完成时的典型时间标志，表示动作在将来某一时间点之前完成，应使用 will have done 结构，故选 A。B 现在完成时与将来时间矛盾；C 一般将来时不能体现“到某时间点之前已完成”的含义；D 过去完成时用于过去的过去。by + 将来时间点搭配将来完成时是四级语法高频考点。\n\n## 例题2 · 倒装结构\n\n语法题：Not until the experiment was over ______ the significance of the data. 选择正确的选项。\n\n- A. did the researchers realize\n- B. the researchers realized\n- C. the researchers did realize\n- D. realized the researchers\n\n**参考答案**　A\n\nNot until 位于句首时，主句必须使用部分倒装结构，即把助动词提到主语之前。原句正常语序为 The researchers did not realize the significance of the data until the experiment was over，倒装后为 Not until the experiment was over did the researchers realize...，故选 A。B、C 未倒装，D 是全部倒装（谓语整体提前），均不符合语法规则。倒装结构是四级选词填空和写作中的常考语法点。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-english-cet4-q-5",
+      "mod-english-cet4-q-2"
+    ]
   },
   {
     "id": "mod-english-cet4-l-3",
     "courseId": "mod-english-cet4-c-2",
     "order": 1,
-    "title": "英语四级备考 API 接口规范与数据通信",
+    "title": "从上下文定位阅读证据",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 英语四级备考 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `英语四级备考` 的开发实践中，`英语四级备考 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 英语四级备考 生产实践示例\nconsole.log(\"Initializing 英语四级备考 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括阅读理解、解题技巧、信息匹配。",
+    "contentMarkdown": "## 例题1 · 解题技巧\n\n阅读技巧题：在四级仔细阅读中遇到题目 “The word 'it' in Line 3 refers to ______”，最有效的解题方法是什么？\n\n- A. 回到原文该代词出现的位置，在其前文中寻找逻辑和语法上都能指代的名词\n- B. 直接选择选项中在文章里出现次数最多的名词\n- C. 根据全文主旨大意推测，不必回到原文定位\n- D. 选择距离该代词最远的名词，因为指代关系通常跨段落\n\n**参考答案**　A\n\n代词指代题必须回文定位：代词的指代对象一般出现在其前文（就近原则优先），且需要在单复数、语义逻辑上与代词一致，将候选名词代入原句验证是否通顺即可确定答案，故选 A。B 出现频率高的词往往是主题词而非指代对象；C 不定位就作答容易被主旨干扰；D 与就近原则相反。这是仔细阅读细节题的基本功。\n\n## 例题2 · 信息匹配\n\n长篇阅读（匹配题）技巧：四级 Section B 信息匹配题要求将 10 个句子与原文段落配对。以下解题策略中最高效的是？\n\n- A. 先读题目句子并圈出数字、大写专有名词等定位词，再回原文扫读寻找同义改写\n- B. 先把原文从头到尾精读一遍并做笔记，再逐题匹配\n- C. 按段落顺序依次为每段寻找对应题目，因为题目顺序与段落顺序一致\n- D. 只看每段第一句话，题目中出现相同单词即可确定匹配\n\n**参考答案**　A\n\n信息匹配题的核心策略是“带着定位词扫读”：数字、专有名词、特殊概念词在原文中不易被改写，是最可靠的定位线索；同时要警惕题目对原文的同义替换（paraphrase），故选 A。B 全文精读耗时过长，该题型建议控制在 15 分钟以内；C 匹配题题目顺序与段落顺序不一致，这是它与仔细阅读的重要区别；D 原词重现反而常是干扰陷阱，且关键信息未必在段首。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-english-cet4-q-6",
+      "mod-english-cet4-q-13"
+    ]
   },
   {
     "id": "mod-english-cet4-l-4",
     "courseId": "mod-english-cet4-c-2",
     "order": 2,
-    "title": "英语四级备考 核心控制器与数据校验机制",
+    "title": "听力中的预判与信息提取",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 英语四级备考 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `英语四级备考` 的开发实践中，`英语四级备考 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 英语四级备考 生产实践示例\nconsole.log(\"Initializing 英语四级备考 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括听力、应试技巧、考试常识。",
+    "contentMarkdown": "## 例题1 · 应试技巧\n\n听力技巧题：在四级听力长对话（Long Conversation）部分，以下哪种做法最有助于提高正确率？\n\n- A. 利用播放题目说明（Directions）的时间快速预读选项，预测对话话题和提问方向\n- B. 听录音时逐词记录整段对话内容，听完后再看题目\n- C. 只听对话开头一句，其余时间用于涂答题卡\n- D. 遇到听不懂的单词立刻停下来回想词义，直到想起来为止\n\n**参考答案**　A\n\n四级听力题目不印在试卷上但选项可见，利用 Directions 播放时间预读选项，可以推断对话场景（如租房、选课、求职）和考查点，带着预期去听能显著提高抓取关键信息的效率，故选 A。B 逐词记录会顾此失彼，听力考查理解而非听写；C 关键信息分布在整段对话中，只听开头会遗漏大量考点；D 纠结单个生词会导致错过后续内容，正确做法是跳过生词继续听。\n\n## 例题2 · 考试常识\n\n判断：四级听力播放过程中，考生可以先把答案标记在试题册上，等听力全部结束后再统一涂答题卡，监考老师会预留专门的涂卡时间。\n\n**参考答案**　错误\n\n错误。按照四级考试规定，听力录音播放结束后会立即收回听力部分答题卡（答题卡 1），不单独预留涂卡时间。因此考生必须边听边在答题卡上作答（或利用每题间隔快速涂卡），把答案全部留到最后再涂是四级考场上最常见的失分事故之一。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-english-cet4-q-10",
+      "mod-english-cet4-q-20"
+    ]
   },
   {
     "id": "mod-english-cet4-l-5",
     "courseId": "mod-english-cet4-c-3",
     "order": 1,
-    "title": "英语四级备考 缓存优化与垃圾回收调优",
+    "title": "汉译英中的表达选择",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 英语四级备考 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `英语四级备考` 的开发实践中，`英语四级备考 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 英语四级备考 生产实践示例\nconsole.log(\"Initializing 英语四级备考 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括翻译、汉译英、应试技巧。",
+    "contentMarkdown": "## 例题1 · 汉译英\n\n翻译技巧题：将“中国的茶文化已有数千年的历史”译成英文，以下译文最地道、语法最准确的是？\n\n- A. Chinese tea culture has a history of several thousand years.\n- B. Chinese tea culture has several thousand years history.\n- C. The tea culture of China have a history of thousands year.\n- D. China's tea culture is several thousand years.\n\n**参考答案**　A\n\n“有……年的历史”的标准译法是 have/has a history of + 时间段，A 中 several thousand years 数词修饰正确（thousand 不加 s），主谓一致无误，故选 A。B 缺少 of 结构且名词所有格使用不当（应为 several thousand years' history）；C 主谓不一致（culture 单数应用 has）且 thousands year 形式错误；D 缺少 history 一词，直接说 is several thousand years 语义残缺。历史文化类表达是四级段落翻译的高频话题。\n\n## 例题2 · 应试技巧\n\n关于四级段落翻译（汉译英）的应对技巧，以下说法正确的有哪些？（多选）\n\n- A. 遇到不会翻译的难词，可以用意思相近的简单词替换或解释性翻译，避免留白\n- B. 汉语多短句、多主动，译成英文时可适当合并句子并使用被动语态或从句\n- C. 翻译评分只看词汇难度，语法错误不影响得分\n- D. 翻译内容多涉及中国历史、文化、经济和社会发展，平时应积累相关话题词汇\n\n**参考答案**　A、B、D\n\nA 正确，翻译评分看整体达意，用 simple word 替换比空着不译得分更高；B 正确，汉英句法差异要求译者进行句式重组，如合并流水短句、化主动为被动；D 正确，四级翻译大纲明确话题范围为中国的历史、文化、经济与社会发展。C 错误，评分标准同时考察语言准确性（含语法）和译文完整流畅度，语法错误会直接扣分。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-english-cet4-q-7",
+      "mod-english-cet4-q-16"
+    ]
   },
   {
     "id": "mod-english-cet4-l-6",
     "courseId": "mod-english-cet4-c-3",
     "order": 2,
-    "title": "英语四级备考 可观测性日志与分布式链路监控",
+    "title": "写作中的句型与衔接",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 英语四级备考 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `英语四级备考` 的开发实践中，`英语四级备考 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 英语四级备考 生产实践示例\nconsole.log(\"Initializing 英语四级备考 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括写作、高分句型、常用句式。",
+    "contentMarkdown": "## 例题1 · 高分句型\n\n写作题：四级作文若要表达“越来越多的大学生开始重视心理健康”，以下句子表达最准确且符合书面语规范的是？\n\n- A. An increasing number of college students are attaching importance to mental health.\n- B. More and more college students is paying attention on mental health.\n- C. College students more and more start to care mental health.\n- D. The number of college students are increasing to value mental health.\n\n**参考答案**　A\n\nA 使用 an increasing number of + 复数名词（谓语用复数）和 attach importance to（重视）两个书面语高分表达，语法与搭配均正确。B 主谓不一致（students 应配 are），且 pay attention 的正确搭配是 to 而非 on；C 语序混乱，care 表示“在意”需接 about；D the number of 作主语时谓语应用单数 is，且 increasing to value 结构逻辑不通。用 an increasing number of 替换 more and more 是写作提分的常用技巧。\n\n## 例题2 · 常用句式\n\n以下哪些英文表达可以在四级写作中用来引出他人观点或表达个人立场？（多选）\n\n- A. From my perspective, ...\n- B. Some people hold the view that ...\n- C. As far as I am concerned, ...\n- D. Long time no see, ...\n\n**参考答案**　A、B、C\n\nA（在我看来）、C（就我而言）用于表达个人立场，B（有些人持有这样的观点）用于引出他人观点，三者都是四级议论文的规范书面表达。D “Long time no see”（好久不见）是口语寒暄用语，不能用于议论文写作。积累观点引出句式可以提升作文的结构感和语言多样性。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-english-cet4-q-14",
+      "mod-english-cet4-q-15"
+    ]
   }
 ]
